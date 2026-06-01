@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Política de Privacidade — Somma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:       #f9f8f6;
+    --bg-2:     #f2f0ec;
+    --border:   #e4e1db;
+    --text-1:   #1a1916;
+    --text-2:   #5c5a54;
+    --text-3:   #9a9890;
+    --accent:   #1a1916;
+    --font:     'Plus Jakarta Sans', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text-1);
+    font-family: var(--font);
+    font-size: 15px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── HEADER ── */
+  header {
+    border-bottom: 1px solid var(--border);
+    background: var(--bg);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .header-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--text-1);
+  }
+  .brand span { color: var(--text-3); }
+  .header-meta {
+    font-size: 11px;
+    color: var(--text-3);
+    letter-spacing: 0.04em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 24px 48px;
+    border-bottom: 1px solid var(--border);
+  }
+  .hero-tag {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-3);
+    border: 1px solid var(--border);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    color: var(--text-1);
+    margin-bottom: 16px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--text-2);
+  }
+  .hero-sub {
+    font-size: 14px;
+    color: var(--text-2);
+    max-width: 520px;
+  }
+  .hero-dates {
+    display: flex;
+    gap: 24px;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  .hero-date-item { font-size: 12px; color: var(--text-3); }
+  .hero-date-item strong { display: block; color: var(--text-1); font-weight: 500; font-size: 13px; margin-bottom: 2px; }
+
+  /* ── LAYOUT ── */
+  .layout {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px 80px;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 0 48px;
+    align-items: start;
+  }
+
+  /* ── TOC ── */
+  .toc {
+    position: sticky;
+    top: 73px;
+    padding: 32px 0;
+  }
+  .toc-label {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-3);
+    margin-bottom: 14px;
+  }
+  .toc-list { list-style: none; }
+  .toc-list li { margin-bottom: 2px; }
+  .toc-list a {
+    font-size: 12px;
+    color: var(--text-3);
+    text-decoration: none;
+    display: block;
+    padding: 4px 0;
+    transition: color 0.15s;
+    border-left: 2px solid transparent;
+    padding-left: 10px;
+  }
+  .toc-list a:hover { color: var(--text-1); border-left-color: var(--border); }
+
+  /* ── CONTENT ── */
+  .doc {
+    padding: 32px 0;
+  }
+
+  .section {
+    margin-bottom: 48px;
+    scroll-margin-top: 90px;
+  }
+
+  .section-num {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-3);
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--text-1);
+    margin-bottom: 14px;
+    line-height: 1.3;
+  }
+
+  p {
+    font-size: 14px;
+    color: var(--text-2);
+    margin-bottom: 12px;
+    line-height: 1.8;
+  }
+
+  ul, ol {
+    margin: 10px 0 14px 0;
+    padding-left: 20px;
+  }
+  li {
+    font-size: 14px;
+    color: var(--text-2);
+    margin-bottom: 6px;
+    line-height: 1.7;
+  }
+
+  strong { color: var(--text-1); font-weight: 500; }
+
+  .highlight-box {
+    background: var(--bg-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 16px 0;
+  }
+  .highlight-box p { margin-bottom: 0; }
+
+  .contact-card {
+    background: var(--text-1);
+    color: #f9f8f6;
+    border-radius: 10px;
+    padding: 24px 28px;
+    margin-top: 16px;
+  }
+  .contact-card .label { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(249,248,246,0.45); margin-bottom: 4px; }
+  .contact-card .value { font-size: 14px; color: rgba(249,248,246,0.9); margin-bottom: 16px; }
+  .contact-card .value:last-child { margin-bottom: 0; }
+  .contact-card a { color: rgba(249,248,246,0.75); }
+
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 40px 0;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid var(--border);
+    background: var(--bg-2);
+  }
+  .footer-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .footer-brand { font-size: 13px; font-weight: 500; color: var(--text-1); }
+  .footer-meta { font-size: 11px; color: var(--text-3); }
+
+  @media (max-width: 640px) {
+    .layout { grid-template-columns: 1fr; }
+    .toc { display: none; }
+    .hero { padding: 40px 20px 32px; }
+    .layout { padding: 0 20px 60px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">Somma<span>.</span></div>
+    <div class="header-meta">Documentos legais</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-tag">Documento legal</div>
+  <h1>Política de <em>Privacidade</em></h1>
+  <p class="hero-sub">Este documento descreve como a Somma coleta, utiliza e protege os dados pessoais dos usuários de suas ferramentas e plataformas digitais.</p>
+  <div class="hero-dates">
+    <div class="hero-date-item">
+      <strong>Versão atual</strong>
+      1.0
+    </div>
+    <div class="hero-date-item">
+      <strong>Data de vigência</strong>
+      01 de junho de 2026
+    </div>
+    <div class="hero-date-item">
+      <strong>Última atualização</strong>
+      01 de junho de 2026
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+
+  <!-- TOC -->
+  <aside class="toc">
+    <div class="toc-label">Neste documento</div>
+    <ul class="toc-list">
+      <li><a href="#s1">1. Quem somos</a></li>
+      <li><a href="#s2">2. Dados coletados</a></li>
+      <li><a href="#s3">3. Finalidade do uso</a></li>
+      <li><a href="#s4">4. Meta / Facebook</a></li>
+      <li><a href="#s5">5. Compartilhamento</a></li>
+      <li><a href="#s6">6. Armazenamento</a></li>
+      <li><a href="#s7">7. Seus direitos</a></li>
+      <li><a href="#s8">8. Cookies</a></li>
+      <li><a href="#s9">9. Menores de idade</a></li>
+      <li><a href="#s10">10. Alterações</a></li>
+      <li><a href="#s11">11. Contato</a></li>
+    </ul>
+  </aside>
+
+  <!-- DOCUMENT -->
+  <main class="doc">
+
+    <div class="section" id="s1">
+      <div class="section-num">01</div>
+      <h2>Quem somos</h2>
+      <p>A <strong>Somma</strong> é uma agência de marketing e consultoria com atuação em performance digital, gestão de tráfego pago e inteligência de dados para o mercado imobiliário e empresas parceiras.</p>
+      <p>Nossas ferramentas e dashboards internos são utilizados exclusivamente pela equipe Somma e por clientes autorizados para monitorar e otimizar campanhas publicitárias em plataformas digitais, incluindo Meta Ads (Facebook e Instagram).</p>
+      <div class="highlight-box">
+        <p>Esta política se aplica a todas as ferramentas digitais desenvolvidas e operadas pela Somma, incluindo dashboards internos conectados à API do Meta Ads.</p>
+      </div>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s2">
+      <div class="section-num">02</div>
+      <h2>Dados coletados</h2>
+      <p>Para o funcionamento das nossas ferramentas, podemos coletar as seguintes categorias de informações:</p>
+      <ul>
+        <li><strong>Dados de autenticação:</strong> tokens de acesso fornecidos voluntariamente pelo usuário para conexão com a API do Meta Ads. Esses tokens não são armazenados em servidores externos e permanecem apenas na sessão ativa do navegador.</li>
+        <li><strong>Dados de performance de campanhas:</strong> métricas agregadas de campanhas publicitárias (impressões, cliques, gasto, leads, CTR, CPL, CPM, ROAS) obtidas via API do Meta.</li>
+        <li><strong>Dados de uso da ferramenta:</strong> interações com o dashboard (filtros selecionados, períodos consultados) para melhoria da experiência.</li>
+        <li><strong>Dados de contato:</strong> nome, e-mail e informações fornecidas voluntariamente em formulários de contato ou onboarding de clientes.</li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s3">
+      <div class="section-num">03</div>
+      <h2>Finalidade do uso dos dados</h2>
+      <p>Os dados coletados são utilizados exclusivamente para as seguintes finalidades:</p>
+      <ul>
+        <li>Exibição e análise de métricas de campanhas publicitárias gerenciadas pela Somma ou por seus clientes;</li>
+        <li>Geração de relatórios de performance de mídia paga;</li>
+        <li>Otimização de campanhas e tomada de decisão estratégica;</li>
+        <li>Comunicação com clientes e parceiros sobre o andamento dos serviços;</li>
+        <li>Melhoria contínua das ferramentas e dashboards internos.</li>
+      </ul>
+      <p>Não utilizamos dados pessoais para fins de marketing próprio sem consentimento prévio, nem os vendemos ou cedemos a terceiros para fins comerciais.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s4">
+      <div class="section-num">04</div>
+      <h2>Integração com Meta / Facebook</h2>
+      <p>Nossas ferramentas utilizam a <strong>API de Marketing do Meta</strong> para acessar dados de contas de anúncios autorizadas. Ao conectar sua conta, você autoriza expressamente a leitura das seguintes informações via API:</p>
+      <ul>
+        <li>Dados de performance de campanhas, conjuntos de anúncios e anúncios;</li>
+        <li>Métricas de alcance, impressões, cliques, conversões e gastos;</li>
+        <li>Informações sobre status e configuração de campanhas;</li>
+        <li>Dados de contas de anúncio vinculadas ao Business Manager autorizado.</li>
+      </ul>
+      <div class="highlight-box">
+        <p>O acesso é realizado exclusivamente mediante <strong>Access Token fornecido pelo próprio usuário</strong>, gerado via Meta for Developers. A Somma não armazena tokens de acesso em bancos de dados externos. Os dados de campanha são exibidos em tempo real e não são persistidos fora da sessão ativa.</p>
+      </div>
+      <p>O uso de dados provenientes da API do Meta está sujeito aos <a href="https://developers.facebook.com/terms/" target="_blank">Termos de Serviço da Plataforma Meta for Developers</a> e à <a href="https://www.facebook.com/privacy/policy/" target="_blank">Política de Privacidade do Meta</a>.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s5">
+      <div class="section-num">05</div>
+      <h2>Compartilhamento de dados</h2>
+      <p>A Somma <strong>não vende, aluga ou comercializa</strong> dados pessoais de usuários ou clientes. O compartilhamento de informações ocorre apenas nas seguintes situações:</p>
+      <ul>
+        <li><strong>Com o próprio cliente:</strong> relatórios e dashboards são compartilhados com o cliente titular das campanhas analisadas;</li>
+        <li><strong>Com fornecedores de tecnologia:</strong> ferramentas de infraestrutura (hospedagem, versionamento) utilizadas para operar os serviços, que possuem obrigação contratual de confidencialidade;</li>
+        <li><strong>Por obrigação legal:</strong> quando exigido por lei, ordem judicial ou autoridade competente.</li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s6">
+      <div class="section-num">06</div>
+      <h2>Armazenamento e segurança</h2>
+      <p>Adotamos medidas técnicas e organizacionais adequadas para proteger as informações contra acesso não autorizado, alteração, divulgação ou destruição. Entre as práticas adotadas:</p>
+      <ul>
+        <li>Tokens de acesso são mantidos apenas na memória da sessão do navegador (nunca em localStorage, cookies persistentes ou bancos de dados externos);</li>
+        <li>Comunicações com a API do Meta são realizadas exclusivamente via HTTPS;</li>
+        <li>Acesso às ferramentas é restrito a colaboradores e clientes autorizados.</li>
+      </ul>
+      <p>Os dados de campanha obtidos via API do Meta são armazenados temporariamente apenas para exibição no dashboard e não são persistidos após o encerramento da sessão.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s7">
+      <div class="section-num">07</div>
+      <h2>Seus direitos (LGPD)</h2>
+      <p>Em conformidade com a <strong>Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD)</strong>, você possui os seguintes direitos em relação aos seus dados pessoais:</p>
+      <ul>
+        <li><strong>Confirmação e acesso:</strong> saber se tratamos dados sobre você e acessá-los;</li>
+        <li><strong>Correção:</strong> solicitar a atualização de dados incompletos, inexatos ou desatualizados;</li>
+        <li><strong>Anonimização ou eliminação:</strong> solicitar que dados desnecessários sejam anonimizados ou eliminados;</li>
+        <li><strong>Portabilidade:</strong> receber seus dados em formato estruturado;</li>
+        <li><strong>Revogação do consentimento:</strong> revogar a qualquer momento o consentimento para uso dos seus dados;</li>
+        <li><strong>Oposição:</strong> se opor ao tratamento de dados realizado em desconformidade com a LGPD.</li>
+      </ul>
+      <p>Para exercer qualquer um desses direitos, entre em contato pelos canais indicados na seção 11.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s8">
+      <div class="section-num">08</div>
+      <h2>Cookies e tecnologias similares</h2>
+      <p>Nossas ferramentas podem utilizar tecnologias de armazenamento local (como <em>sessionStorage</em>) exclusivamente para manter o estado da sessão durante o uso do dashboard. Não utilizamos cookies de rastreamento, cookies de publicidade ou tecnologias de monitoramento comportamental de terceiros em nossas ferramentas internas.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s9">
+      <div class="section-num">09</div>
+      <h2>Menores de idade</h2>
+      <p>Nossas ferramentas e serviços são direcionados exclusivamente a pessoas jurídicas e profissionais maiores de 18 anos. Não coletamos intencionalmente dados pessoais de menores de idade. Caso identifique que dados de um menor foram coletados, entre em contato imediatamente para que possamos proceder com a eliminação.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s10">
+      <div class="section-num">10</div>
+      <h2>Alterações nesta política</h2>
+      <p>Esta Política de Privacidade pode ser atualizada periodicamente para refletir mudanças em nossos serviços, práticas ou obrigações legais. Sempre que houver alterações relevantes, a data de "última atualização" no topo do documento será modificada.</p>
+      <p>Recomendamos a revisão periódica deste documento. O uso continuado das nossas ferramentas após alterações publicadas implica concordância com os novos termos.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section" id="s11">
+      <div class="section-num">11</div>
+      <h2>Contato</h2>
+      <p>Para dúvidas, solicitações relacionadas aos seus dados pessoais ou exercício dos direitos previstos na LGPD, entre em contato:</p>
+      <div class="contact-card">
+        <div class="label">Empresa</div>
+        <div class="value">Somma — Agência de Marketing e Consultoria</div>
+        <div class="label">E-mail</div>
+        <div class="value"><a href="mailto:contato@somma.com.br">contato@somma.com.br</a></div>
+        <div class="label">Localização</div>
+        <div class="value">Curitiba, Paraná — Brasil</div>
+        <div class="label">Encarregado de dados (DPO)</div>
+        <div class="value">A ser designado — contato via e-mail acima</div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">Somma · Documentos Legais</div>
+    <div class="footer-meta">Versão 1.0 · Vigência: 01/06/2026 · Curitiba, PR</div>
+  </div>
+</footer>
+
+</body>
+</html>
